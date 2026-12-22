@@ -39,7 +39,6 @@ foreach (int target in targets)
 
 BSTNode? BSTSearch(BinarySearchTree tree, int target)
 {
-    
     BSTNode? current = tree.Root;
     while (current is not null)
     {
@@ -56,7 +55,8 @@ class BinarySearchTree
 {
     public BSTNode Root;
 
-    public BinarySearchTree(BSTNode root){
+    public BinarySearchTree(BSTNode root)
+    {
         Root = root;
     }
 

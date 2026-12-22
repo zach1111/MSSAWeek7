@@ -33,7 +33,6 @@ void SelectionSort(int[] arrayToSort)
         {
             (arrayToSort[i], arrayToSort[minIndex]) = (arrayToSort[minIndex], arrayToSort[i]);
         }
-
     }
     return;
 }
